@@ -231,15 +231,19 @@ See **requirements.txt** for exact versions.
 
 If you use this code or data, please cite:
 
-> Haghani M., Dhulipalla K.V., Li S. “Harnessing DNA Foundation Models for Cross-Species Transcription Factor Binding Site Prediction in Plant Genomes.” *bioRxiv* (2025).  
+> Haghani M., Dhulipalla K.V., Li S. “Harnessing DNA Foundation Models for Cross-Species Transcription Factor Binding Site Prediction in Plant Genomes.” *Proceedings of the 20th Machine Learning in Computational Biology meeting* (2025).  
 
 ```bibtex
-@article{Haghani2025TFBS,
-  title   = {Harnessing DNA Foundation Models for Cross-Species Transcription Factor Binding Site Prediction in Plant Genomes},
-  author  = {Haghani, Maryam and Dhulipalla, Krishna Vamsi and Li, Song},
-  journal = {Proceedings of the 20th Machine Learning in Computational Biology, PMLR},
-  year    = {2025},
-  url     = {https://proceedings.mlr.press/v311/haghani25a.html}
+@InProceedings{pmlr-v311-haghani25a,
+  title = {Harnessing DNA Foundation Models for Cross-Species Transcription Factor Binding Site Prediction in Plant Genomes},
+  author = {Haghani, Maryam and Dhulipalla, Krishna Vamsi and Li, Song},
+  booktitle = {Proceedings of the 20th Machine Learning in Computational Biology meeting},
+  pages = {189--198},
+  year = {2025},
+  volume = {311},
+  series = {Proceedings of Machine Learning Research},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v311/haghani25a.html}
 }
 ```
 ---
